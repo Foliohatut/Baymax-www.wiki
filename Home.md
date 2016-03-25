@@ -1,2 +1,2 @@
 
-http://severi.dy.fi:8080/baymax/
+http://baymax.severi.dy.fi:8080/
